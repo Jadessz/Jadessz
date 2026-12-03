@@ -1,21 +1,21 @@
 {
   "username": "Jadessz",
-  "generated_at": "2026-12-02T04:35:49Z",
+  "generated_at": "2026-12-03T09:08:28Z",
   "range": {
     "start": "2025-11-30",
+    "end": "2026-12-03"
+  },
+  "total_contributions": 887,
+  "active_days": 157,
+  "current_streak": {
+    "length": 123,
+    "start": "2026-08-02",
     "end": "2026-12-02"
   },
-  "total_contributions": 885,
-  "active_days": 156,
-  "current_streak": {
-    "length": 122,
-    "start": "2026-08-02",
-    "end": "2026-12-01"
-  },
   "longest_streak": {
-    "length": 122,
+    "length": 123,
     "start": "2026-08-02",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
   "best_day": {
     "date": "2026-10-14",
@@ -1492,6 +1492,10 @@
     },
     {
       "date": "2026-12-02",
+      "count": 2
+    },
+    {
+      "date": "2026-12-03",
       "count": 0
     }
   ]
