@@ -87,6 +87,7 @@ Things I tinker with between client work:
 
 | Project | What it is |
 | --- | --- |
+| [web-design-playbook](https://github.com/Jadessz/web-design-playbook) | Fact-checked web design playbook with AI-ready rule files, plus a zero-dependency studio dashboard built with it |
 | [ClaudeCX](https://github.com/Jadessz/ClaudeCX) | Codex skill that hands coding to Claude Code through a guarded bridge, with a live dashboard and Codex review |
 | [JadeTracker](https://github.com/Jadessz/JadeTracker) | Full-stack task tracker built for fast day-to-day use |
 | [brain_council](https://github.com/Jadessz/brain_clone) | Claude skill that runs a decision through 8 AI advisors and a chairman verdict |
